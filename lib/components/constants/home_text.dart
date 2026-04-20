@@ -1,0 +1,3 @@
+class HomeText {
+  static String home_about_me = "Hey there, I'm Md. Rakib Shahriar, a dynamic Computer Science and Engineering student at Daffodil International University, on a mission to revolutionize the digital landscape! As a budding full-stack developer, I'm passionate about blending artistry with functionality to create captivating online experiences. Eager to dive into new challenges and unleash the power of technology, let's collaborate and turn visions into reality!";
+}
